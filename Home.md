@@ -8,7 +8,7 @@
 #### 1. 本地推理出字幕并导入
 - 适用于：音频文件✅｜字幕文件🈚️
 - 需要本地下载模型，使用tiny还是large丰俭由人。
-- ~~模型下载地址：https://huggingface.co/ggerganov/whisper.cpp/tree/main~~ggml模型已废弃
+- ~~模型下载地址：https://huggingface.co/ggerganov/whisper.cpp/tree/main~~ ggml模型已废弃
 
 #### 2.使用API提取字幕并导入
 - 适用于：音频文件✅｜字幕文件🈚️
