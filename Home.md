@@ -8,7 +8,7 @@
 #### 1. 本地推理出字幕并导入
 - 适用于：音频文件✅｜字幕文件🈚️
 - 需要本地下载模型，使用tiny还是large丰俭由人。
-- ~~模型下载地址：https://huggingface.co/ggerganov/whisper.cpp/tree/main~~ 已经不再使用ggml模型
+- ~~模型下载地址：https://huggingface.co/ggerganov/whisper.cpp/tree/main~~ ~~已经不再使用ggml模型~~
 - 模型下载地址：https://huggingface.co/openai/models?search=whisper
 
 #### 2.使用API提取字幕并导入
@@ -19,5 +19,5 @@
 
 #### 3. 直接导入
 - 适用于：音频文件✅｜字幕文件✅
-- 1. 要用点小工具，从bilibili中下载录播文件+字幕文件，然后直接导入。小工具具体就不在这里说了。
+- 1. 使用b站视频下载插件+b站字幕下载插件，下载对应的录播文件+字幕文件，然后直接导入。小工具具体就不在这里说了。
 - 2. 最经济，最省钱，推荐。
